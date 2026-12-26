@@ -37,7 +37,7 @@ Pickle.com의 개인 AI 에이전트 **Pickle**을 처음 접하는 사람을 �
 
 **앱 비교:** [19장 피클과 다른 AI 에이전트 앱](https://wikidocs.net/498581)은 피클을 기준으로 ChatGPT Work, Claude Cowork, Manus, Gemini Apps의 작업·승인·반복 실행·비용 확인 방법을 비교합니다. 공식 앱 아이콘과 출처를 함께 싣고, 같은 일을 직접 시험할 때 쓸 표를 제공합니다.
 
-**처음 만나는 AI 시리즈:** 피클을 읽은 뒤 다른 개인 에이전트의 승인·연결·보안 구조를 이어 공부하려면 [처음 만나는 Muse](https://github.com/hae02y/muse-ai-manual)를 보세요. 두 책은 각각 독립적으로 읽을 수 있고, Muse 책의 [시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)에서 MCP·하네스·컴퓨터 사용 AI 등 관련 입문서로 이동할 수 있습니다.
+**처음 만나는 AI 시리즈:** 피클을 읽은 뒤 다른 개인 에이전트의 승인·연결·보안 구조를 이어 공부하려면 [처음 만나는 Muse](https://wikidocs.net/book/22782)를 보세요. 두 책은 각각 독립적으로 읽을 수 있고, Muse 책의 [시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)에서 MCP·하네스·컴퓨터 사용 AI 등 관련 입문서로 이동할 수 있습니다.
 
 ## 이 매뉴얼의 사용법
 
