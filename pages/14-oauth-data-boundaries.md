@@ -2,6 +2,10 @@
 
 > 이 장은 [공개 소스의 연결 흐름](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/README.md)과 [egress policy](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/docs/egress-policy.md)를 분석한다. 실제 연결 가능한 앱과 권한 목록은 계정·시점별로 바뀔 수 있다.
 
+![외부 제공사의 토큰 발급과 enclave API 요청 경로, 작업 실행 영역으로 전달되는 응답 데이터의 경계](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/pickle-oauth-data.svg)
+
+*그림: [v3.4.0 공개 README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md)의 일반적인 토큰 처리 경계를 이 책에서 설명하기 위해 단순화했다. 연결별 예외와 실제 계정의 데이터 흐름은 아래 설명과 검증 절차를 함께 읽는다.*
+
 ## OAuth가 해결하는 문제와 남기는 문제
 
 OAuth 연결에서는 사용자가 서비스 제공자에게 피클의 접근 범위를 승인하고, 피클 쪽은 발급된 토큰으로 API를 호출한다. 이는 서비스 비밀번호를 매번 넘기는 방식과 다르다. 공개 소스의 node는 지원되는 연결에서 토큰을 enclave 안에서 받아 사용하고, `forward` 요청을 미리 정의된 provider 주소로 보낸다고 설명한다. 하지만 **토큰을 숨기는 것과 API 응답 데이터까지 숨기는 것은 별개**다. 이메일 본문, 문서 내용, 계정 정보 같은 응답은 작업을 수행하기 위해 운영자 쪽 AI 시스템으로 넘어갈 수 있다.

@@ -2,6 +2,10 @@
 
 > 이 장의 모델 구조 설명은 **기능으로부터의 기술적 추론**이다. Pickle이 사용한 특정 모델, 학습 데이터, 프롬프트, 벤치마크는 공개 자료로 확인하지 못했다. 제품에서 확인되는 기능은 [공식 소개](https://pickle.com/help/start/what-is-pickle)와 [작업 안내](https://pickle.com/help/tasks/delegate)를 따로 인용한다.
 
+![사용자 목표에서 계획과 도구 선택, 실행, 결과 검증으로 이어지고 조건이 맞지 않으면 계획을 갱신하는 설명 도식](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/pickle-agent-techniques.svg)
+
+*그림: 이 책에서 작성한 일반적인 에이전트 작업 과정의 설명 도식. [작업 위임 공식 안내](https://www.pickle.com/help/tasks/delegate)를 바탕으로 구성했으며 내부 구현을 확인한 그림은 아니다.*
+
 ## 웹 작업: 화면 인식에서 상태 검증까지
 
 공식 안내에 따르면 Pickle은 실제 브라우저에서 웹사이트를 조작한다. 이를 구현하려면 에이전트가 화면 또는 문서 구조를 읽고, 현재 페이지가 어떤 상태인지 판별하며, 클릭·입력·스크롤 후 결과를 다시 확인해야 한다. **컴퓨터 비전 기반 화면 인식인지, DOM/접근성 트리 기반인지, 둘의 혼합인지 Pickle의 내부 방식은 미공개**다.

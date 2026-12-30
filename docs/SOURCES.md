@@ -16,6 +16,8 @@
 
 20장의 `assets/friends-3d-world.png`는 2026-12-30 이 책을 위해 생성·확인한 개념 일러스트입니다. 공식 캐릭터 또는 제품 캡처가 아닙니다. 공개 배포 자산 URL은 향후 변경될 수 있습니다.
 
+같은 날 12장 `pickle-agent-techniques.svg`, 14장 `pickle-oauth-data.svg`, 16장 `pickle-verification-evidence.svg`, 18장 `pickle-december-timeline.svg`를 직접 제작했습니다. 공식 자료를 바탕으로 한 설명 도식이며 제품 내부 화면이나 실측 결과를 나타내지 않습니다. SVG는 접근성 및 구조 검사와 실제 렌더링을 확인했습니다.
+
 ## 기술 분석의 버전과 1차 자료
 
 | 자료 | 이 책에서 확인한 범위 |

@@ -2,6 +2,10 @@
 
 > **자료 재확인: 2026년 12월 30일.** 이전 [`credential-enclave` commit `cff16a3`](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)의 분석과 최신 [v3.4.0](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)의 확인 범위를 함께 다룬다. 서비스 침투 시험이나 실제 실행 노드의 독립 감사는 수행하지 않았다. 재현 절차에서도 **분석에 사용한 커밋**과 **실행 노드의 릴리스**를 따로 기록해야 한다.
 
+![릴리스와 고정 커밋, release proof, 실행 노드의 attestation, 같은 빌드의 PCR을 단계적으로 대조하는 검증 절차 도식](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/pickle-verification-evidence.svg)
+
+*그림: [v3.4.0 공개 릴리스](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)와 [검증 안내](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md#verify-it-yourself)를 바탕으로 작성한 독자용 검증 절차. 실제 계정에서 수행한 실험 결과가 아니다.*
+
 ## 위협 모델: 자산, 상대, 신뢰 가정
 
 | 자산 | 가능한 위협 | 공개 설계의 대응 | 남는 가정·위험 |
