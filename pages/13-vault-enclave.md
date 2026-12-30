@@ -1,6 +1,6 @@
 # 13. Vault의 암호화·키 위임·Nitro Enclave
 
-> **소스 기준:** [`credential-enclave` commit `cff16a3`](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d), 2026년 11월 9일. 아래 설명은 공개 코드와 문서에 대한 **정적 분석**이다. 실제 계정의 실행 노드를 독립 검증한 결과는 아니다.
+> **소스 기준: 2026년 12월 30일 재확인.** 기존 [`credential-enclave` commit `cff16a3`](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)(11월 9일) 분석에 [v3.4.0](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)의 변경 내용을 추가했다. 실제 계정의 실행 노드는 독립 검증하지 않았다.
 
 ## 왜 ‘암호화된 저장’만으로 충분하지 않은가
 
@@ -46,6 +46,10 @@ Nitro의 attestation은 [AWS 공식 문서](https://docs.aws.amazon.com/enclaves
 [`egress-policy.md`](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/docs/egress-policy.md)의 분류에서 Vault 비밀번호·카드 번호·CVC는 `release`에 의해 한 필드씩 반환될 수 있다. TOTP는 seed 자체가 node에 남지만 **6자리 코드**가 반환될 수 있다. 반면 OAuth 토큰은 `release`가 거부한다. 이 차이는 실제 위험 평가에 직접 영향을 준다.
 
 예를 들어 비밀번호를 사이트에 입력하는 작업에서는 **사이트, 브라우저 실행 환경, 값을 전달받은 worker**를 신뢰해야 한다. 카드 입력 작업에서는 금액·상점·결제 대상 확인이 추가로 필요하다. 그래서 [04장](https://wikidocs.net/471756)의 결제 승인과 [07장](https://wikidocs.net/471759)의 데이터 공유를 별도로 점검해야 한다.
+
+## 최신 릴리스에서 위임을 읽는 방법
+
+[`v3.4.0` README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md)는 기기가 확인한 node에 사용자 키를 봉인해 맡기는 기간을 **사용자가 고르는 1~30일**로 설명하며, 앱을 마지막으로 연 시점을 기준으로 센다. 사용자가 위임을 끄는 동작은 모든 node가 다음 키 사용 전에 읽는 기록으로 남아야 한다. 기기는 node의 서명된 확인 응답을 받아야 끄기가 기록됐다고 표시하고, 확인되지 않으면 그 상태를 따로 보여 준다는 설계다. 구버전의 단순 “철회 요청” 설명보다 **요청·공통 기록·기기 확인**의 세 단계를 나눠 봐야 한다. 또한 보안 화면은 이를 그리는 앱 릴리스부터 적용되고, 그 이전 화면의 입력은 운영자 영역을 지난 값으로 분류된다. 실제 계정의 앱 빌드와 실행 node를 대조하지 않은 이 책의 분석은 이 구조의 작동을 실측한 증명이 아니다.
 
 ## 철회와 업데이트의 한계
 

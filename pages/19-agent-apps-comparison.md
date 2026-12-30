@@ -1,6 +1,6 @@
 # 19. 피클과 다른 AI 에이전트 앱, 어떤 일을 맡길까
 
-> **확인일: 2026년 11월 24일.** 이 장은 Pickle, ChatGPT Work, Claude Cowork, Manus, Gemini Apps의 **공식 도움말에 적힌 작업 경로**를 비교합니다. 다섯 앱에 같은 일을 시켜 성공률·속도·가격을 실측한 결과가 아닙니다. 기능은 국가, 요금제, 기기, 조직 관리자 설정에 따라 달라질 수 있습니다.
+> **확인일: 2026년 12월 30일.** Pickle, Muse, ChatGPT Work, Claude Cowork, Manus, Gemini Apps의 공식 도움말에 공개된 작업 경로를 비교합니다. 여섯 제품에 같은 일을 시켜 성공률·속도·가격을 실측하지는 않았습니다. 기능은 국가, 요금제, 기기, 조직 관리자 설정에 따라 달라질 수 있습니다.
 
 이 책을 따라 식당 후보를 찾고, 예약 조건을 확인해 보았다면 이런 질문이 생길 수 있습니다. “피클 말고 다른 AI 에이전트에게도 같은 일을 맡길 수 있을까?” 답은 제품 이름보다 **어느 사이트에 어떻게 들어가고, 어디서 사람에게 묻고, 무엇을 완료 증거로 남기는지**에 달려 있습니다.
 
@@ -11,14 +11,15 @@
 | 공식 앱 아이콘 | 이 장에서 비교하는 제품 | 공식 문서에서 확인한 작업 경로 |
 | --- | --- | --- |
 | ![Pickle 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-pickle.png) | [Pickle](https://www.pickle.com/help/tasks/delegate) | 대화에서 맡긴 일을 웹사이트에서 진행하고, 필요한 경우 전화 |
-| ![ChatGPT 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-chatgpt.png) | [ChatGPT Work](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex) | 연결 앱·파일과 별도 클라우드 브라우저로 여러 단계의 일 수행 |
+| ![Muse 앱 아이콘](https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/muse-official-icon.png) | [Meta Muse](https://muse.ai/) | 사용자의 전용 클라우드 컴퓨터와 연결 계정·웹 브라우저에서 여러 단계의 작업 수행 |
+| ![ChatGPT 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-chatgpt.png) | [ChatGPT Work](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) | 연결 앱·파일과 별도 클라우드 브라우저로 여러 단계의 일 수행 |
 | ![Claude 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-claude.png) | [Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) | 연결 도구·파일·지원되는 브라우저 또는 컴퓨터 사용으로 작업 |
 | ![Manus 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-manus.png) | [Manus](https://manus.im/en/blog/manus-browser-operator) | 클라우드 브라우저 또는 사용자가 허용한 로컬 브라우저, 연결 도구 |
 | ![Gemini 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-gemini.png) | [Gemini Apps의 Tasks](https://support.google.com/gemini/answer/17094507) | 연결 앱과 로컬 Chrome 또는 별도 원격 브라우저를 이용한 작업 |
 
-*아이콘 출처: [Pickle 공식 프레스킷](https://www.pickle.com/press-kit), [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Manus](https://manus.im/), [Gemini](https://gemini.google.com/app) 공식 사이트. 2026년 11월 24일 제공된 앱 아이콘을 원본 비율대로 48픽셀로 표시했습니다. 각 상표는 해당 회사의 것이며, 이 비교는 제휴나 추천을 뜻하지 않습니다.*
+*아이콘 출처: [Pickle 공식 프레스킷](https://www.pickle.com/press-kit), [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Manus](https://manus.im/), [Gemini](https://gemini.google.com/app) 공식 사이트에서 2026년 11월 24일 확인한 아이콘 및 [Muse 공식 사이트](https://muse.ai/favicon.ico)에서 12월 26일 확인한 아이콘. 각 상표는 해당 회사의 것입니다.*
 
-OpenAI의 [ChatGPT agent 안내](https://help.openai.com/en/articles/11752874-chatgpt-agent)는 기존 agent 모드가 더 이상 제공되지 않는다고 적고, 긴 작업에는 **ChatGPT Work**를 안내합니다. 이 장에서 과거 agent 모드와 현재 Work를 한 제품처럼 섞어 설명하지 않는 이유입니다.
+OpenAI의 [현재 에이전트 도구 안내](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)는 Pro·조건에 맞는 Business와 Plus에서 Chat과 Work를 한 대화에서 쓸 수 있다고 안내합니다. Claude의 [Cowork 시작 안내](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)도 조건에 맞는 계정에서 채팅과 Cowork 통합 경험이 제공된다고 설명합니다. 따라서 과거 화면의 모드 선택 버튼이 내 계정에 없다고 해서 에이전트 작업을 못 한다는 뜻은 아닙니다. 실제 도구 접근 조건을 확인하세요.
 
 ## 비교표를 읽는 다섯 가지 질문
 
@@ -50,7 +51,7 @@ Pickle은 웹에서 일을 진행하고 온라인으로 끝나지 않는 경우 
 
 피클은 사용자의 선호를 기억하고 예약 작업을 실행한다고 안내합니다. 다만 예약 작업은 계정의 사용량을 쓰고 한도에 따라 건너뛸 수 있으며, 아침 브리핑의 기본 활성 상태는 공식 문서 사이에도 설명이 다릅니다. 실제 계정의 작업 목록과 기록을 확인해야 합니다. [피클 예약 작업](https://www.pickle.com/help/tasks/scheduled), [피클 사용량](https://www.pickle.com/help/credits/usage-credits)
 
-Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)에서 연결 도구와 파일을 이용해 정기 보고서를 만들 수 있다고 설명합니다. Manus는 [자동화 안내](https://www.manus.im/features/automations)에서 시간이나 앱 이벤트로 작업을 시작하고 실행 기록을 볼 수 있다고 합니다. Gemini는 [Tasks 안내](https://support.google.com/gemini/answer/17094507)에서 일정이 붙은 작업을 관리하도록 안내합니다. ChatGPT Work도 [작업 안내](https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex)에서 긴 작업과 일정·이벤트 기반 실행을 설명합니다.
+Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)에서 연결 도구와 파일을 이용해 정기 보고서를 만들 수 있다고 설명합니다. Manus는 [자동화 안내](https://www.manus.im/features/automations)에서 시간이나 앱 이벤트로 작업을 시작하고 실행 기록을 볼 수 있다고 합니다. Gemini는 [Tasks 안내](https://support.google.com/gemini/answer/17094507)에서 일정이 붙은 작업을 관리하도록 안내합니다. ChatGPT Work도 [작업 안내](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt)에서 긴 작업과 일정·이벤트 기반 실행을 설명합니다.
 
 이 기능들은 이름이 비슷해도 설정이 같지 않습니다. “지난 회의의 참석자를 기억한다”는 사실이 “다음 주에도 참석자에게 메일을 보낸다”는 허락이 되지 않습니다. 반복 실행을 만들 때는 **읽을 계정, 보낼 대상, 다음 실행 시각, 중단 방법, 실패 알림**을 각각 적어 두세요.
 
@@ -65,26 +66,28 @@ Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/1
 | 제품 | 공식 문서에서 확인한 승인 방식 | 독자가 특히 살필 점 |
 | --- | --- | --- |
 | Pickle | 작업 조건 카드와 결제 조건 변경 시 재확인 | 이미 품목·금액을 허용했다면 매번 다시 묻지 않을 수 있음 |
+| Muse | 외부 행동을 Sentinel이 검토하고 중요 행동에 이용자 승인을 요구하는 설계 | 연결된 계정과 행동 승인, 결과 검증을 각각 확인 |
 | ChatGPT Work | 새 사이트 접근 허용과 예약·결제 같은 중대한 행동의 확인을 분리 | 사이트를 열게 한 것과 예약을 확정하라는 것은 다름 |
 | Claude Cowork | 도구별 권한 및 컴퓨터 사용 허용 | 어떤 앱과 파일을 열게 했는지, 실제 전송·삭제 전 확인하는지 |
 | Manus | 로컬 브라우저 작업을 시작할 때 세션 허용, 자동화 발송·게시의 확인 설정 | 브라우저 세션과 반복 실행의 승인 범위를 따로 확인 |
-| Gemini Apps | 한 번·현재 대화·항상 허용 등 행동별 선택 | “항상 허용”이 다음 작업에도 적용됨 |
+| Gemini Apps | 행동별 한 번 허용 또는 항상 허용과 민감 행동의 별도 확인 | “항상 허용”이 다음 작업에도 적용될 수 있으므로 저장된 권한을 확인 |
 
-근거: [피클 결제 확인](https://www.pickle.com/help/tasks/confirm-before-payment), [ChatGPT 클라우드 브라우저](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), [Claude 컴퓨터 사용](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork), [Manus Browser Operator](https://manus.im/en/blog/manus-browser-operator)와 [자동화](https://www.manus.im/features/automations), [Gemini 권한 안내](https://support.google.com/gemini/answer/18766567).
+근거: [피클 결제 확인](https://www.pickle.com/help/tasks/confirm-before-payment), [Muse 이용자 주도권 안내](https://about.fb.com/ko/news/2026/12/muse-does-the-work-you-stay-in-control/), [ChatGPT 클라우드 브라우저](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt), [Claude 컴퓨터 사용](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork), [Manus Browser Operator](https://manus.im/en/blog/manus-browser-operator)와 [자동화](https://www.manus.im/features/automations), [Gemini 권한 안내](https://support.google.com/gemini/answer/18766567).
 
 예를 들어 피클에서 “A 식당, 토요일 6시, 2명, 예약금 없음”을 허용했다면 같은 조건을 진행할 때 다시 묻지 않을 수 있습니다. 반대로 날짜나 금액이 바뀌면 이전 허락의 범위 밖입니다. ChatGPT Work에서는 클라우드 브라우저의 **사이트 접근 허용**이 예약 확정 승인까지 포함하지 않는다고 공식 문서가 분명히 구분합니다. 다른 앱에서도 현재 허락이 **이 단계만인지, 이번 작업 전체인지, 이후 작업까지인지** 확인하세요.
 
 ## 내 계정에서 실제로 열리는 기능인가요?
 
-| 제품·기능 | 2026년 11월 24일 공식 안내에서 먼저 확인할 조건 |
+| 제품·기능 | 2026년 12월 30일 공식 안내에서 먼저 확인할 조건 |
 | --- | --- |
-| Pickle | 한국어 약관 URL은 12월 8일 시행 예정판을 표시합니다. 연령·지역·플랜은 가입 화면과 현재 계정에서 다시 확인해야 합니다. [18장 업데이트 노트](https://wikidocs.net/498492) |
+| Pickle | 12월 30일 시행 한국어 약관과 한국어 도움말의 일일 무료 한도, 영어 도움말의 주간 플랜을 구분합니다. [18장 업데이트 노트](https://wikidocs.net/498492) |
+| Muse | 12월 10일 한국 출시가 발표되었습니다. 설치 가능 여부, 연결 도구와 Secure VM 또는 Confidential VM 제공 여부는 계정별로 확인합니다. [Meta 한국 출시](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/) |
 | ChatGPT Work의 클라우드 브라우저 | 지원 지역의 유료 플랜에 제공되며 Free·Go는 제외됩니다. 조직의 권한 설정에 따라 다를 수 있습니다. [공식 안내](https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt) |
-| Claude Cowork | 유료 플랜에 제공되지만 데스크톱·웹·모바일 및 조직 유형에 따라 접근 조건이 다릅니다. 컴퓨터 사용도 별도 지원 조건을 확인해야 합니다. [Cowork 안내](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [컴퓨터 사용 안내](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) |
+| Claude Cowork | 유료 플랜에 제공되며 데스크톱·웹·모바일 및 조직 유형별 조건이 있습니다. macOS·Windows의 화면 조작은 별도 지원·승인 조건을 봅니다. [Cowork 안내](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [컴퓨터 사용 안내](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork) |
 | Manus Browser Operator | 로컬 브라우저 확장 기능과 클라우드 브라우저를 구분하고, 실제 계정에서 연결·세션 허용 상태를 확인합니다. [공식 소개](https://manus.im/en/blog/manus-browser-operator) |
-| Gemini Apps의 Tasks | 18세 이상 개인 Google 계정과 기록 사용 설정이 필요합니다. 공식 안내는 한국을 현재 구독 없이 제공되는 지역에 포함합니다. 직장·학교 계정은 대상이 아닙니다. [Tasks 안내](https://support.google.com/gemini/answer/17094507) |
+| Gemini Apps의 Tasks | 18세 이상 개인 Google 계정과 기록 사용 설정이 필요합니다. 공식 안내는 일부 제외 지역을 명시하고 웹·모바일·Mac 앱을 안내합니다. 직장·학교 계정은 현재 대상이 아닙니다. [Tasks 안내](https://support.google.com/gemini/answer/17094507) |
 
-이 조건은 기능을 실제로 써 본 결과가 아니라 **공식 문서의 접근 안내**입니다. 특히 조직 계정이라면 관리자 설정 때문에 제품 소개에 나온 버튼이 보이지 않을 수 있습니다. 비교를 시작하기 전에 다섯 앱 모두 같은 수준의 권한으로 열려 있는지 확인하세요.
+이 조건은 공식 문서의 접근 안내입니다. 특히 조직 계정이라면 관리자 설정 때문에 제품 소개에 나온 버튼이 보이지 않을 수 있습니다. 비교를 시작하기 전에 여섯 앱에서 시험에 필요한 조건이 실제로 충족되는지 확인하세요.
 
 ## 비용은 월 구독료 한 줄로 비교할 수 없습니다
 
@@ -101,7 +104,7 @@ Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/1
 
 ## 같은 작은 과제로 직접 비교하는 방법
 
-제품 홍보 문구를 읽는 것보다, **외부 상태를 바꾸지 않는 한 가지 과제**를 같은 조건으로 시험하는 편이 정확합니다. 아래는 독자가 직접 수행할 수 있도록 만든 시험 설계이며, 이 책에서 다섯 제품을 실측했다는 뜻이 아닙니다.
+제품 홍보 문구를 읽는 것보다, **외부 상태를 바꾸지 않는 한 가지 과제**를 같은 조건으로 시험하는 편이 정확합니다. 아래는 독자가 직접 수행할 수 있도록 만든 시험 설계입니다.
 
 > “이번 토요일 저녁 2명이 갈 식당 후보 세 곳을 찾아줘. 1인당 예산은 5만 원 이하야. 가격 근거, 예약 가능 여부의 확인 시각, 취소 조건을 표로 보여 줘. 전화·예약·결제는 하지 마.”
 
@@ -124,3 +127,17 @@ Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/1
 ## 함께 읽는 책: 처음 만나는 Muse
 
 2026년 12월 26일, Meta의 개인 AI 에이전트 Muse를 다룬 별도의 입문서를 공개했습니다. Muse의 Secure VM, Sentinel, 계정 연결과 승인, 결과 검증을 살펴보며 피클에서 익힌 작업 경계와 비교해 보세요. [처음 만나는 Muse 읽기](https://wikidocs.net/book/22782)
+
+## 기술 비교: 에이전트가 어디에서 행동하는가
+
+같은 메일 정리라도 연결 API를 쓰는 방식, 새 브라우저에서 페이지를 여는 방식, 내 컴퓨터에 이미 로그인된 화면을 움직이는 방식은 실패 지점이 다릅니다. 메일 API의 토큰이 만료되면 다시 연결할 수 있고, 브라우저가 로그인 화면에서 멈추면 사람이 인계할 수 있습니다. 로컬 프로그램을 조작하면 실제 컴퓨터의 작업과 충돌할 여지도 생깁니다. 어떤 에이전트가 더 편할지 결정할 때는 맡기는 일과 그 일을 실행하는 위치를 함께 고려하세요.
+
+| 실행 위치 | 비교할 제품 예시 | 확인할 경계 |
+| --- | --- | --- |
+| 에이전트 전용 클라우드 환경 | Muse의 Secure VM, ChatGPT 클라우드 브라우저, Manus 클라우드 브라우저 | 연결·로그인 상태, 외부 반출, 실행 종료 여부 |
+| 사용자 컴퓨터의 브라우저·앱 | Claude 컴퓨터 사용, Manus Browser Operator, Gemini 지원 Mac 앱 | 접근 허용 앱, 실행 세션, 다른 작업에 미치는 영향 |
+| 연결 계정과 웹·전화 작업 | Pickle의 작업 위임, 각 제품의 공식 연결 도구 | 읽기와 쓰기 권한, 자격 증명 보호, 최종 결과 |
+
+Meta는 Muse의 초기 설계에서 런타임 컨테이너와 민감한 호스트 서비스의 분리, 외부 상호작용을 검토하는 Sentinel을 설명합니다. Pickle은 이 책 13~16장에서 다루는 공개 credential-enclave 소스와 접근 기록을 근거로 자격 증명 처리 경계를 살펴볼 수 있습니다. 두 제품의 공개 범위가 서로 다르므로 동일한 보안 수준을 측정했다고 간주하지 않습니다. 비교하려면 최소한 자격 증명의 위치, 접근을 허용하는 주체, 감사를 위해 볼 수 있는 기록을 세 항목으로 구분해야 합니다.
+
+공식 기술 자료: [Muse 안전 설계](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse), [Pickle 공개 enclave 저장소](https://github.com/pickle-com/credential-enclave), [Claude 컴퓨터 사용](https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork), [Manus Browser Operator](https://manus.im/en/blog/manus-browser-operator).

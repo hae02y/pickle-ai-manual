@@ -1,6 +1,6 @@
 # 16. 위협 모델과 재현 가능한 검증 절차
 
-> **자료 재확인: 2026년 11월 24일.** 이 장은 [`credential-enclave` commit `cff16a3`](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)의 공개 자료에 근거한 보안·시스템 분석이다. 서비스 침투 시험, 실제 계정 실험, 코드 전체의 형식 검증, 제3자 보안 감사가 아니다. 릴리스 태그는 달라질 수 있으므로 아래 재현 절차에서도 **분석에 사용한 커밋**과 **실행 노드의 릴리스**를 따로 기록해야 한다.
+> **자료 재확인: 2026년 12월 30일.** 이전 [`credential-enclave` commit `cff16a3`](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)의 분석과 최신 [v3.4.0](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)의 확인 범위를 함께 다룬다. 서비스 침투 시험이나 실제 실행 노드의 독립 감사는 수행하지 않았다. 재현 절차에서도 **분석에 사용한 커밋**과 **실행 노드의 릴리스**를 따로 기록해야 한다.
 
 ## 위협 모델: 자산, 상대, 신뢰 가정
 
@@ -55,6 +55,10 @@
 이 책은 1–2단계의 **문서와 소스 구조 검토**를 수행했다. 3–5단계는 실제 서비스 환경·계정에 대한 독립 실측이 필요하므로 수행했다고 주장하지 않는다.
 
 일반 독자는 코드를 빌드하지 않아도 이 구분을 사용할 수 있다. 공식 문서가 설명한 기능은 실제 계정에서 다시 보고, 비용·예약·공유 결과는 외부 서비스에서 확인한다. 공개 소스의 보장을 읽을 때는 항상 “이 보장이 **어느 구성 요소**와 **어느 버전**에 관한 것인가?”를 함께 묻는다.
+
+## 최신 release를 재현 대상으로 삼는 절차
+
+12월 30일 기준 공개된 [`v3.4.0` release](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)는 커밋 [`393916ac284a715a9b6d32ebd570b76c5edcea90`](https://github.com/pickle-com/credential-enclave/tree/393916ac284a715a9b6d32ebd570b76c5edcea90)과 PCR0·PCR1·PCR2를 release statement에 연결한다. 이 값은 **그 릴리스 이미지의 측정값**이지 이 책 독자의 계정에서 실행 중인 node를 확인한 값은 아니다. [공식 README의 검증 절차](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md#verify-it-yourself)는 같은 커밋의 `credential-enclave-verify` 도구로 release proof와 node attestation을 확인하고, 독립 빌드의 측정값을 비교하도록 안내한다. 실제 계정의 node 자료에는 로그인한 사용자의 접근과 기기 상태 확인이 필요하다. 여기서는 태그·커밋·공개 문서까지만 대조했고 계정 자료를 받거나 비밀값을 사용하거나 실행 node를 검증하지 않았다. 그러므로 결과 표에는 **소스 재현 가능성**과 **현재 서비스 검증 여부**를 따로 적어야 한다.
 
 ## 남아 있는 연구 질문
 

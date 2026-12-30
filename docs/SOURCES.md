@@ -1,6 +1,20 @@
 # 공식 출처와 확인 범위
 
-최초 확인일: 2026년 11월 2일. 기술 분석의 고정 소스 확인일: **2026년 11월 17일**. 제품 문구 재확인일: **2026년 11월 24일**. 아래는 Pickle.com 및 기반 기술의 공식 자료입니다. 제품 설명과 공개 소스에 대한 정적 분석이며, 독립적인 사용성·보안 감사 결과가 아닙니다.
+최초 확인일: 2026년 11월 2일. 이전 기술 분석 기준: 2026년 11월 17일. 최신 제품 문구와 기술 소스 확인일: **2026년 12월 30일**. 아래는 공식 자료와 확인 범위입니다. 실제 계정의 사용성·보안은 독립적으로 측정하지 않았습니다.
+
+## 2026년 12월 30일 공개 배포본 확인
+
+공식 사이트가 제공하는 웹 문서의 내용이 브라우저에서 렌더링되기 때문에, 현재 HTML에서 참조한 공개 자바스크립트와 한국어·영어 도움말 데이터 자산을 직접 읽었습니다. 검색 스냅샷에는 이전 시행일 문구가 남아 있을 수 있습니다.
+
+| 자료 | 확인한 범위 |
+| --- | --- |
+| [공식 한국어 이용약관](https://www.pickle.com/ko/terms-of-service), [개인정보 처리방침](https://www.pickle.com/ko/privacy-policy), [운영정책](https://www.pickle.com/ko/operating-policy), [위치정보 약관](https://www.pickle.com/ko/location-terms) | [2026-12-30 배포된 공개 main 자산](https://www.pickle.com/assets/main-nCVAkm17.js)의 시행일 필드 2026-12-30, 이전 시행일 12-26·12-08 등. [한국어 약관 본문 자산](https://www.pickle.com/assets/terms-of-service-CLvdpNwX.js)의 이용 자격 조항 확인. |
+| [한국어 도움말 원문 자산](https://www.pickle.com/assets/sources-DRzSj5PG.js), [영어 도움말 원문 자산](https://www.pickle.com/assets/sources-BBpewd5X.js) | 소개·사용량·요금제·예약 작업 비교. 한국어 자료는 국내 무료·일일 초기화·티켓·기본 브리핑 미소모를 설명. 영어 자료는 주간 플랜, 브리핑 기본 상태 문구 차이를 설명. 실제 계정 표시를 확인해야 함. |
+| [v3.4.0 릴리스](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0), [고정 SHA 393916a README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md) | 2026-12-23 릴리스·main 커밋 일치, 키 위임 기간과 철회, 보호 화면 버전 조건, OAuth 예외, 공개 소스·실제 실행 노드 검증 구별. 11~16장 보강. |
+| [친구에게 말 전하기](https://www.pickle.com/help/friends/pass-message), [연락처 추가](https://www.pickle.com/help/friends/add), [정보 공개 범위](https://www.pickle.com/help/privacy/sharing-settings), [3D 월드 시작](https://www.pickle.com/help/world/start), [지도](https://www.pickle.com/help/world/map), [에너지·버블](https://www.pickle.com/help/world/energy-bubbles), [AR·공부](https://www.pickle.com/help/world/ar-study) | 20장 추가. 연락처 상호 등록, 메시지 중간 전달, 공유 경계, iOS 크리터 조건, 위치 공개 범위, 일반 사용량과 에너지의 차이. |
+| [ChatGPT 에이전트 도구](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt), [Claude Cowork](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork), [Manus Browser Operator](https://manus.im/en/blog/manus-browser-operator), [Gemini Tasks](https://support.google.com/gemini/answer/17094507), [Meta Muse 한국 출시](https://about.fb.com/ko/news/2026/12/meta-muse-launch-in-korea/), [Muse 안전 설계](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse) | 19장 6종 비교 개정. 실제 사용과 성능 비교는 독자 실습 범위. Muse 아이콘은 기존 독립권의 [공식 사이트 아이콘](https://muse.ai/favicon.ico) 사본을 식별용으로 연결. |
+
+20장의 `assets/friends-3d-world.png`는 2026-12-30 이 책을 위해 생성·확인한 개념 일러스트입니다. 공식 캐릭터 또는 제품 캡처가 아닙니다. 공개 배포 자산 URL은 향후 변경될 수 있습니다.
 
 ## 기술 분석의 버전과 1차 자료
 

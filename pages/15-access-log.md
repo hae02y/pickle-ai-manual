@@ -39,6 +39,10 @@
 
 새 release로 위임을 옮길 때 사용하는 Sigstore Rekor 검증도 범위를 나눠 읽어야 한다. [프로토콜](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/docs/protocol.md)은 node가 signed entry timestamp를 확인하지만 inclusion proof와 checkpoint까지 확인하지 않는다고 밝힌다. 이는 로그에 항목이 있다는 주장에 대해 확인한 증거의 종류가 다르다는 뜻이다.
 
+## 로그가 보이는 방식도 버전에 따라 다르다
+
+[`v3.4.0` README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md)는 사용 전에 S3 Object Lock 저장을 확인한다는 순서를 유지하면서, 기기가 node가 서명한 로그 목록을 읽고 **보호된 화면**에 보여 주는 경로를 설명한다. 다만 그 화면은 해당 기능을 그리는 앱 릴리스부터 적용된다. 이전 앱에서는 backend가 화면을 제공한다는 제한이 명시돼 있으므로, “현재 모든 사용자 화면이 운영자와 독립적”이라고 단정할 수 없다. 운영자가 기기의 조회 요청에 답하지 않으면 기기는 임의의 빈 목록을 보여 주는 대신 **기록을 읽을 수 없다고 표시**한다는 설계다. 이 표시와 실제로 기록이 없는 상태를 구분해야 한다. 공개 로그가 존재하는 것과 사용자가 그 로그를 읽었다는 것도 다르다. 이상한 접근을 발견했을 때는 앱의 로그 상태, provider 기록, 결제·예약 내역을 함께 보며 실제 사건을 판단한다.
+
 ## 독자가 실제로 점검할 순서
 
 1. 피클 앱의 [접근 로그](https://pickle.com/help/privacy/activity)에서 **어느 연결·어느 시각·어떤 행위**였는지 본다.

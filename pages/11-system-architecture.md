@@ -1,6 +1,6 @@
 # 11. 피클 에이전트의 시스템 구조: 확인 사실과 추론
 
-> **자료 재확인: 2026년 11월 24일.** 이 장은 [Pickle 공식 도움말](https://pickle.com/help/start/what-is-pickle)과 공개된 [`credential-enclave` 고정 커밋](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)을 읽은 결과다. 공개 소스가 보여 주는 것은 **자격 증명 처리 구성 요소**다. 피클 전체 AI 모델이나 현재 운영 환경을 독립 검증한 결과가 아니다.
+> **자료 재확인: 2026년 12월 30일.** 11월 분석은 [Pickle 공식 도움말](https://pickle.com/help/start/what-is-pickle)과 공개된 [`credential-enclave` 고정 커밋](https://github.com/pickle-com/credential-enclave/tree/cff16a343bf5bb7953e5b65df6ab3600107e127d)에 근거한다. 이번 개정에서는 [v3.4.0](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)의 확인 사항을 추가했다. 공개 소스의 범위는 자격 증명 처리 구성 요소이며 전체 AI 모델 또는 현재 운영 환경을 독립 검증하지 않았다.
 
 ## 연구 질문과 증거의 수준
 
@@ -52,6 +52,10 @@
 공개 [`credential-enclave` README](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/README.md)는 기기 쪽 secure program, Nitro Enclave 안의 node, host relay, 프로토콜, 검증 도구를 구분한다. 비밀 정보가 어디서 복호화되고 어떤 경로로 나가는지 검토할 수 있는 자료다.
 
 그러나 이 저장소는 대화 모델, 음성 처리 모델, 브라우저 조작 모델, 기억 검색 알고리즘을 공개하지 않는다. 이후 장에서도 **보안 구조에 대한 소스 분석**과 **AI 기능에 대한 설계 추론**의 증거 수준을 따로 표시한다.
+
+## 2026년 12월 공개 소스가 더 보여 주는 경계
+
+12월 30일 확인한 최신 공개 태그는 [`v3.4.0`](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)이며 node 소스 커밋은 [`393916ac284a715a9b6d32ebd570b76c5edcea90`](https://github.com/pickle-com/credential-enclave/tree/393916ac284a715a9b6d32ebd570b76c5edcea90)이다. 앞의 `cff16a3` 분석은 당시 버전의 기록으로 읽어야 한다. [새 README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md)는 기기 secure program, enclave node, host, provider 정의, 검증 도구를 별도 구성 요소로 설명한다. 계정이 이용하는 node의 코드와 provider 주소 정의까지 검증하려는 설계가 분명해졌다. 다만 브라우저·통화·대화 모델을 다루는 backend 코드는 이 저장소에 없으며, 기기 앱 소스도 아직 공개되지 않았다고 명시한다. 따라서 공개 코드에서 확인한 자격 증명 경계를 제품 전체의 AI 구조나 실제 계정의 실행 상태로 확대하면 안 된다. **공개 소스 확인**, **일반적인 에이전트 설계 추론**, **실제 서비스 실측**을 서로 다른 근거로 기록해야 한다.
 
 ## 이 장의 검증 가능한 결론
 

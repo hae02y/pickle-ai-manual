@@ -26,6 +26,10 @@ PKCE 적용 여부는 **이 소스 버전의 provider별 구현**에 대한 설�
 
 또 다른 예외는 [`oauth_imported` 레코드](https://github.com/pickle-com/credential-enclave/blob/cff16a343bf5bb7953e5b65df6ab3600107e127d/docs/egress-policy.md)다. 이 경로의 토큰은 기기가 암호화하기 **전에 운영자 영역에 있었던 값**이다. 이후 node 안에서 사용된다는 설명만으로 그 이전의 취급까지 소급해 보호됐다고 말할 수 없다. 연결 평가에는 **발급·가져오기 이전 경로**도 포함해야 한다.
 
+## 새 소스의 provider별 예외를 다시 읽기
+
+최신 [`v3.4.0` README](https://github.com/pickle-com/credential-enclave/blob/393916ac284a715a9b6d32ebd570b76c5edcea90/README.md)는 OAuth 토큰이 provider에서 node로 직접 발급되고 공개된 provider 정의의 주소로만 전달되는 경로를 설명한다. 그러나 같은 문서는 **Slack·Notion·GitHub 토큰**에 대한 강한 비공개 주장이 후속 두 변경 전에는 성립하지 않는다고 적는다. 현재 설명에는 Slack·Notion 승인에 PKCE가 없고, 세 연결의 등록 client 자체가 운영자에게 사용자 자원 접근을 준다는 예외가 남아 있다. 따라서 “토큰이 enclave에 있으니 운영자가 해당 서비스에 접근할 수 없다”는 결론은 잘못이다. provider 정의가 해시로만 공개되는 경우에는 허용 host가 각 접근 로그에 보이더라도 그 host의 실제 소유자와 동작을 사용자가 따로 확인해야 한다. 토큰 보호, OAuth client 권한, API가 반환한 데이터는 서로 다른 검증 대상이다.
+
 ## 허용 주소와 권한 범위
 
 node가 연결 API를 호출할 때 목적지를 제한해도, provider의 API 권한이 넓으면 많은 데이터를 읽을 수 있다. 또한 공개 소스는 일부 주소 허용 규칙이 **접두사 기반이라 넓을 수 있음**을 한계로 적는다. 기술적 통제를 평가할 때는 `토큰 비공개 → 네트워크 목적지 제한 → API 권한 → 응답 데이터 처리`를 **서로 다른 네 가지 질문**으로 봐야 한다.
