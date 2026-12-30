@@ -21,7 +21,7 @@
 
 이 개정은 [공식 사이트 배포 코드](https://www.pickle.com/assets/main-nCVAkm17.js), [한국어 도움말 원문 자산](https://www.pickle.com/assets/sources-DRzSj5PG.js), [영어 도움말 원문 자산](https://www.pickle.com/assets/sources-BBpewd5X.js)을 직접 확인했습니다. 배포 자산의 이름은 업데이트마다 달라질 수 있습니다. 독자에게는 정식 도움말 페이지와 앱 설정을 우선 안내합니다.
 
-친구끼리 피클을 통해 대화하는 기능과 iOS의 3D 월드를 처음 써 보는 분은 [20장](20-friends-and-3d-world.md)에서 연락처, 공유 범위, 에너지와 사용량을 차례대로 살펴볼 수 있습니다.
+친구끼리 피클을 통해 대화하는 기능과 iOS의 3D 월드를 처음 써 보는 분은 [20장](https://wikidocs.net/527669)에서 연락처, 공유 범위, 에너지와 사용량을 차례대로 살펴볼 수 있습니다.
 
 ## 이전 확인에서 기록한 차이 (2026년 11월 24일)
 
