@@ -40,7 +40,7 @@ Pickle.com의 개인 AI 에이전트 **Pickle**을 처음 접하는 사람을 �
 
 **친구와 3D 월드:** [20장 친구의 피클과 대화하기, 3D 월드 사용하기](https://wikidocs.net/527669)에서 친구에게 일정을 문의하고 공개 범위를 설정하는 실습, 월드 에너지와 일반 사용량의 차이를 살펴봅니다.
 
-**처음 만나는 AI 시리즈:** 피클을 읽은 뒤 다른 개인 에이전트의 승인·연결·보안 구조를 이어 공부하려면 [처음 만나는 Muse](https://wikidocs.net/book/22782)를 보세요. 두 책은 각각 독립적으로 읽을 수 있고, Muse 책의 [시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)에서 MCP·하네스·컴퓨터 사용 AI 등 관련 입문서로 이동할 수 있습니다.
+**처음 만나는 AI 시리즈:** 피클 매뉴얼에 이어 [처음 만나는 Muse](https://wikidocs.net/book/22782), [처음 만나는 Claude Duet](https://wikidocs.net/book/22855), [처음 만나는 네이버 버드(Bird)](https://wikidocs.net/book/22856)를 함께 읽으며 개인·업무 에이전트의 실행 환경과 승인 방식을 비교할 수 있습니다. [시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)는 네 권의 선택 기준과 공통 실습을 설명하고 관련 기술 입문서로 연결합니다.
 
 ## 이 매뉴얼의 사용법
 

@@ -124,9 +124,27 @@ Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/1
 
 선택할 때는 “내가 맡길 일이 무엇인가 → 어떤 자료를 열어야 하나 → 어디까지 행동해도 되나 → 누가 언제 다시 승인하나 → 무엇으로 완료를 확인하나”를 한 줄씩 적으세요. 그 답이 제품의 이름보다 오래 쓸 수 있는 비교 기준입니다. 종이책이나 광고에 위 표의 아이콘을 재사용할 때는 각 회사의 상표·이미지 사용 조건을 별도로 확인해야 합니다.
 
-## 함께 읽는 책: 처음 만나는 Muse
+## 함께 읽는 책: 개인·업무 에이전트 네 권
 
-2026년 12월 26일, Meta의 개인 AI 에이전트 Muse를 다룬 별도의 입문서를 공개했습니다. Muse의 Secure VM, Sentinel, 계정 연결과 승인, 결과 검증을 살펴보며 피클에서 익힌 작업 경계와 비교해 보세요. [처음 만나는 Muse 읽기](https://wikidocs.net/book/22782)
+**2026년 12월 31일 추가 비교.** 기존 표의 Claude Cowork는 파일·연결 자료를 활용한 복합 업무를 다루는 에이전트 환경입니다. Claude Duet는 별도의 능동적 업무 에이전트 앱으로, 12월 10일 연구 프리뷰가 종료됐습니다. 네이버는 12월 16일 생활형 에이전트 Bird를 출시했습니다. 두 제품의 공식 발표와 도움말을 함께 확인했습니다.
+
+| 공식 앱 아이콘 | 제품 | 해당 책 | 확인할 실행 경로 |
+| --- | --- | --- | --- |
+| ![Pickle 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-pickle.png) | Pickle | [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) | 웹 브라우저, 전화, 작업 및 결제 카드 |
+| ![Muse 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/muse-official-icon.png) | Muse | [처음 만나는 Muse](https://wikidocs.net/book/22782) | 개인 클라우드 VM, 연결 계정, 중요 행동 승인 |
+| ![Claude Duet 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/claude-duet-manual/main/assets/duet-icon.png) | Claude Duet | [처음 만나는 Claude Duet](https://wikidocs.net/book/22855) | 업무 브리핑, 연결 앱, 클라우드 컴퓨터, Tasks와 승인 |
+| ![NAVER Bird 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/naver-bird-manual/main/assets/bird-comparison-icon.png) | NAVER Bird | [처음 만나는 네이버 버드(Bird)](https://wikidocs.net/book/22856) | 네이버 자체 서비스·스마트플레이스 API 연동, 예약·결제 최종 승인 |
+
+*아이콘 출처: 각 제품의 공식 프레스킷·제품 페이지 또는 앱 등록 자료. 원본과 변환 정보는 각 저장소의 이미지 대장에 있습니다.*
+
+Claude Duet의 공식 문서는 지원 지역의 유료 계정 등 접근 조건을 안내하며, 일정에 따라 실행하는 루틴은 매번 승인을 요청하지 않을 수 있다고 밝힙니다. 현재 플랜과 조직별 도구·권한을 확인하세요. Bird는 네이버 자체 서비스 연동에 초점을 두고, 최종 확인이 필요한 결제·예약 확정·로그인·본인 인증을 승인받도록 설계했다고 발표했습니다. 네이버의 최대 약 8배 속도 발표는 특정 할인가·숙박 정보 조회 과업에 대한 회사의 당시 측정 결과입니다. 피클을 포함한 전 제품의 실제 업무 속도나 성공률을 독립 실측한 수치로 활용할 수 없습니다. [Claude Duet 시작 안내](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · [Claude Duet 12월 10일 출시 안내](https://claude.com/changelog/claude-duet-out-of-research-preview) · [NAVER Bird 출시 발표](https://www.navercorp.com/media/pressReleasesDetail?seq=10035002).
+
+Anthropic은 12월 21일 Opus 5.6·Sonnet 5.6의 Duet 순차 적용도 발표했습니다. 실제 선택 가능한 모델과 노력 수준은 계정 요금제·조직 설정 및 배포 상태에 따릅니다. [Anthropic 모델 발표](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Duet 모델 설정 안내](https://claude.com/changelog/choose-claude-duet-model-on-more-plans).
+
+12월 31일 네이버는 스마트플레이스 API 연동을 발표해 매장 사업주의 쿠폰 등록, 리뷰 답글 초안, 새소식 게시와 POS 연동 음식점의 매출 정보 확인까지 활용 범위를 넓혔습니다. 사업주 권한과 실제 계정의 연동 상태를 확인한 뒤 해당 업무를 맡기세요. [네이버 스마트플레이스 연동 발표](https://www.navercorp.com/media/pressReleasesDetail?seq=10035038).
+
+네 권은 [시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)의 동일한 장소 조사와 업무 정리 예제를 활용해 비교할 수 있습니다. 회사 소개, 실제 계정에서 확인할 기능, 사용자가 별도로 승인할 행동을 구분해 기록하세요.
+
 
 ## 기술 비교: 에이전트가 어디에서 행동하는가
 
