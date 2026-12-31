@@ -131,9 +131,9 @@ Claude Cowork는 [반복 작업 안내](https://support.claude.com/en/articles/1
 | 공식 앱 아이콘 | 제품 | 해당 책 | 확인할 실행 경로 |
 | --- | --- | --- | --- |
 | ![Pickle 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/pickle-ai-manual/main/assets/agent-logo-pickle.png) | Pickle | [처음 쓰는 피클 AI](https://wikidocs.net/book/21970) | 웹 브라우저, 전화, 작업 및 결제 카드 |
-| ![Muse 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/muse-official-icon.png) | Muse | [처음 만나는 Muse](https://wikidocs.net/book/22782) | 개인 클라우드 VM, 연결 계정, 중요 행동 승인 |
-| ![Claude Duet 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/claude-duet-manual/main/assets/duet-icon.png) | Claude Duet | [처음 만나는 Claude Duet](https://wikidocs.net/book/22855) | 업무 브리핑, 연결 앱, 클라우드 컴퓨터, Tasks와 승인 |
-| ![NAVER Bird 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/naver-bird-manual/main/assets/bird-comparison-icon.png) | NAVER Bird | [처음 만나는 네이버 버드(Bird)](https://wikidocs.net/book/22856) | 네이버 자체 서비스·스마트플레이스 API 연동, 예약·결제 최종 승인 |
+| ![Muse 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/muse-ai-manual/main/assets/muse-official-icon.png) | Muse | [처음 쓰는 뮤즈 AI](https://wikidocs.net/book/22782) | 개인 클라우드 VM, 연결 계정, 중요 행동 승인 |
+| ![Claude Duet 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/claude-duet-manual/main/assets/duet-icon.png) | Claude Duet | [처음 쓰는 클로드듀엣 AI](https://wikidocs.net/book/22855) | 업무 브리핑, 연결 앱, 클라우드 컴퓨터, Tasks와 승인 |
+| ![NAVER Bird 공식 앱 아이콘](https://raw.githubusercontent.com/hae02y/naver-bird-manual/main/assets/bird-comparison-icon.png) | NAVER Bird | [처음 쓰는 버드 AI](https://wikidocs.net/book/22856) | 네이버 자체 서비스·스마트플레이스 API 연동, 예약·결제 최종 승인 |
 
 *아이콘 출처: 각 제품의 공식 프레스킷·제품 페이지 또는 앱 등록 자료. 원본과 변환 정보는 각 저장소의 이미지 대장에 있습니다.*
 

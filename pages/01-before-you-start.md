@@ -80,8 +80,8 @@ Pickle은 대화, 작업 계획, 웹·전화 실행, 계정 연결, 승인, 결�
 
 | 책 | 다음에 살펴볼 내용 |
 | --- | --- |
-| [처음 만나는 Muse](https://wikidocs.net/book/22782) | Secure VM, Sentinel, 목표·연결 계정과 승인 |
-| [처음 만나는 Claude Duet](https://wikidocs.net/book/22855) | 업무 브리핑, Tasks, 루틴, 연결 앱 및 클라우드 컴퓨터 |
-| [처음 만나는 네이버 버드(Bird)](https://wikidocs.net/book/22856) | 네이버 서비스 API, 생활·매장 관리 및 최종 승인 |
+| [처음 쓰는 뮤즈 AI](https://wikidocs.net/book/22782) | Secure VM, Sentinel, 목표·연결 계정과 승인 |
+| [처음 쓰는 클로드듀엣 AI](https://wikidocs.net/book/22855) | 업무 브리핑, Tasks, 루틴, 연결 앱 및 클라우드 컴퓨터 |
+| [처음 쓰는 버드 AI](https://wikidocs.net/book/22856) | 네이버 서비스 API, 생활·매장 관리 및 최종 승인 |
 
 [네 권의 시리즈 길잡이](https://github.com/hae02y/muse-ai-manual/blob/main/SERIES.md)에서 공통 실습과 선택 기준을 살펴보세요. [처음 만나는 하네스](https://wikidocs.net/book/21451)와 [처음 만나는 MCP](https://wikidocs.net/book/21745)도 함께 읽을 수 있습니다.
