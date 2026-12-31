@@ -6,6 +6,8 @@ Pickle.com의 개인 AI 에이전트 **Pickle**을 처음 접하는 사람을 �
 
 > **본문 개정: 2026년 12월 30일.** [공식 도움말](https://www.pickle.com/help), [개인정보 안내](https://www.pickle.com/privacy), [한국어 약관](https://www.pickle.com/ko/terms-of-service), [공개 자격 증명 처리 소스 v3.4.0](https://github.com/pickle-com/credential-enclave/releases/tag/v3.4.0)를 다시 확인했습니다. 현재 배포된 한국어 약관의 시행일은 **2026년 12월 30일**입니다. 국내 일일 사용량·해외 주간 플랜 안내, 기본 브리핑의 문서 차이, 최신 enclave 공개 사항, 친구의 피클과 3D 월드 실습을 본문에 반영했습니다. 실제 계정에 적용되는 조건은 앱에서 확인하세요. 기술 장은 공개 자료의 정적 분석입니다.
 
+**12월 31일 실습 개정** · [9장 학습 기록](https://wikidocs.net/471761), [17장 개인 작업판](https://wikidocs.net/493290)에 일상 활용 예제와 결과 검증 방법을 추가했습니다.
+
 ## 먼저 알아둘 점
 
 | 질문 | 2026년 12월 30일 기준으로 확인할 점 |
